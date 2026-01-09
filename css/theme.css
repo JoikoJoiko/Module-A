@@ -1,0 +1,25 @@
+:root {
+  --bg: #0b0e14;
+  --bg-alt: #111522;
+  --text: #e6e6e6;
+  --text-muted: #9aa0b2;
+
+  --accent: #6cf2c2;
+  --accent-hover: #5ad9ad;
+
+  --border: #24283a;
+  --card-bg: #151a2d;
+}
+
+.theme-light {
+  --bg: #ffffff;
+  --bg-alt: #f4f6fb;
+  --text: #111111;
+  --text-muted: #555555;
+
+  --accent: #4b6bfb;
+  --accent-hover: #3a56d4;
+
+  --border: #dcdfe8;
+  --card-bg: #ffffff;
+}

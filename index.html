@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя семья - мой космос</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">Моя семья - мой космос</a>
+
+            <nav class="nav">
+                <a href="registration.html">Регистрация</a>
+                <a href="#auth">Авторизация</a>
+                <a href="account.html">Личный кабинет</a>
+                <a href="#about">О нас</a>
+                <a href="#contests">Конкурсы</a>
+                <a href="#search">Поиск</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <button class="theme-toggle" type="button" aria-label="Переключить тему">
+                Тема
+            </button>
+            <button class="menu-toggle" type="button" aria-label="Меню">Меню</button>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="section hero" id="top">
+            <div class="container">
+                <h1>Моя семья - мой космос</h1>
+                <p>Городское семейное мероприятие с космической тематикой</p>
+
+                <div class="slider">
+                    <div class="slider__item">
+                        <div class="card">
+                            <div class="card__media">[изображение]</div>
+                            <h3 class="card__title">Популярный конкурс №1</h3>
+                            <p class="card__text">Краткое описание конкурса.</p>
+                            <div class="card__meta">
+                                <span class="rating">5/5</span>
+                                <a class="btn" href="competitions.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider__controls">
+                        <button type="button">-</button>
+                        <div class="slider__dots">+--</div>
+                        <button type="button">-</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="auth">
+            <div class="container">
+                <h2>Авторизация</h2>
+                <form class="form" action="#" method="post">
+                    <label class="field">
+                        <span>Email</span>
+                        <input class="input" type="email" placeholder="user@mail.ru" required>
+                    </label>
+
+                    <label class="field">
+                        <span>Пароль/span>
+                        <input class="input" type="password" placeholder="user@mail.ru" required>
+                    </label>
+                    
+                    <button class="btn" type="submit">Войти</button>
+                    <a class="link" href="#">Забыли пароль?</a>
+                </form>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2>О нас</h2>
+                <div class="grid about__grid">
+                    <div>
+                        <p>[тут текст из файла]</p>
+                    </div>
+                    <div class="about__media">[картинка]</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="hello">
+            <div class="container">
+                <h2>Приветствие организаторов</h2>
+                <div class="video">
+                    <video controls width="100%">
+                        <source src="media/video/hello.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contests">
+            <div class="container">
+                <h2>Конкурсы</h2>
+
+                <div class="search" id="search">
+                    <input class="input" type="search" placeholder="Поиск по названию">
+                    <button class="btn" type="button">Поиск</button>
+                </div>
+
+                <div class="grid contests__grid">
+                    <article class="card">
+                        <div class="card__media">[Фото]</div>
+                        <h3 class="card__title">Конкурс 1</h3>
+                        <p class="card__text">Описание</p>
+                        <div class="card__meta">
+                            <span>ЗаписейЖ 120</span>
+                            <span class="rating">4/5</span>
+                        </div>
+                        <a class="btn" href="registration.html">Записаться</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__media">[Фото]</div>
+                        <h3 class="card__title">Конкурс 2</h3>
+                        <p class="card__text">Описание</p>
+                        <div class="card__meta">
+                            <span>ЗаписейЖ 120</span>
+                            <span class="rating">4/5</span>
+                        </div>
+                        <a class="btn" href="registration.html">Записаться</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__media">[Фото]</div>
+                        <h3 class="card__title">Конкурс 3</h3>
+                        <p class="card__text">Описание</p>
+                        <div class="card__meta">
+                            <span>ЗаписейЖ 120</span>
+                            <span class="rating">4/5</span>
+                        </div>
+                        <a class="btn" href="registration.html">Записаться</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__media">[Фото]</div>
+                        <h3 class="card__title">Конкурс 4</h3>
+                        <p class="card__text">Описание</p>
+                        <div class="card__meta">
+                            <span>ЗаписейЖ 120</span>
+                            <span class="rating">4/5</span>
+                        </div>
+                        <a class="btn" href="registration.html">Записаться</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="feedback">
+            <div class="container">
+                <h2>Отзывы</h2>
+                <div class="slider slider--feedback">
+                    <div class="card">
+                        <div class="card__meta">
+                            <div class="avatar">[фото]</div>
+                            <div>
+                                <b>Имя автора</b>
+                                <div class="text-muted">01.01.0001</div>
+                            </div>
+                        </div>
+                        <p class="card__text">Текст отзыв</p>
+                        <a class="link" href="competitions.html">К конкурсу</a>
+                    </div>
+                    <div class="slider__peek">[фрагменты других карточек]</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="subscribe">
+            <div class="container">
+                <h2>Подписка на новости</h2>
+                <div class="subsribe-box">
+                    <form class="form" action="#" method="post">
+                        <label class="field">
+                            <span>Email</span>
+                            <input class="input" type="email" placeholder="user@mail.ru" required>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" required>
+                            <span>Согласен на обработку персональных данных</span>
+                        </label>
+
+                        <button class="btn" type="submit">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <div class="container footer__inner">
+            <div class="footer__contacts">
+                <a href="tel: +7123456789">+7123456789</a>
+                <a href="mailto:family@mail.ru">family@mail.ru</a>
+            </div>
+
+            <nav class="footer__nav">
+                <a href="index.html">Главная</a>
+                <a href="index-light.html">Главная-светлая</a>
+                <a href="registration.html">Регистрация</a>
+                <a href="competitions.html">Конкурс</a>
+                <a href="account.html">Личный кабинет</a>
+                <a href="404.html">Страница не найдена (404)</a>
+            </nav>
+        </div>
+    </footer>    
+</body>
+</html>
