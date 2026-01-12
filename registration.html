@@ -31,6 +31,96 @@
     </header>
 
     <main>
+        <section class="section">
+            <div class="container">
+                <h1>Регистрация на конкурс</h1>
+
+                <form class="form form-reg" action="#" method="post" novalidate>
+                    <div class="grid form__grid">
+
+                        <label class="field">
+                            <span>ФИО</span>
+                            <input class="input" type="text" name="fullName" placeholder="Иванов Иван Иванович" required>
+                            <small class="field__hint">Введите полное имя.</small>
+                        </label>
+
+                        
+                        <label class="field">
+                            <span>Email</span>
+                            <input class="input" type="email" name="email" placeholder="user@mail.ru" required>
+                            <small class="field__hint">Мы отправим подтверждение на этот адрес.</small>
+                        </label>
+
+                        
+                        <label class="field">
+                            <span>Телефон</span>
+                            <input class="input" type="tel" name="phone" placeholder="+7 (900) 123-45-67" required>
+                            <small class="field__hint">Формат: +7 (___) ___-__-__</small>
+                        </label>
+
+                        
+                        <label class="field">
+                            <span>Город</span>
+                            <input class="input" type="text" name="city" placeholder="Чебоксары" required>
+                        </label>
+
+                        
+                        <label class="field">
+                            <span>Возраст участника</span>
+                            <input class="input" type="number" name="age" min="1" max="100" placeholder="18" required>
+                        </label>
+
+                        
+                        <label class="field">
+                            <span>Выберите конкурс</span>
+                            <select class="input" name="contest" required>
+                                <option value="" selected disabled>Выберите...</option>
+                                <option value="1">Космический конкурс</option>
+                                <option value="2">Семейная ракета</option>
+                                <option value="3">Галактическая викторина</option>
+                                <option value="4">Орбитальная эстафета</option>
+                                <option value="5">Созвездие талантов</option>
+                            </select>
+                        </label>
+
+                        <fieldset class="fieldset">
+                            <legend>Состав команды</legend>
+
+                            <label class="check">
+                                <input type="checkbox" name="teamParents" checked>
+                                <span>Родители участвуют</span>
+                            </label>
+
+                            <label class="check">
+                                <input type="checkbox" name="teamKids">
+                                <span>Дети участвуют</span>
+                            </label>
+
+                            <label class="check">
+                                <input type="checkbox" name="teamFriends">
+                                <span>Друзья/родственники участвуют</span>
+                            </label>
+                        </fieldset>
+
+                        <label class="check field--full">
+                            <input type="checkbox" name="agree" required>
+                            <span>Согласен(на) на обработку персональных данных</span>
+                        </label>
+
+                        <div class="field--full form__actions">
+                            <button class="btn" type="submit">Отправить заявку</button>
+                            <a class="link" href="index.html">Вернуться на главную</a>
+                        </div>
+
+                        <div class="form__state">
+                            <div class="alert alert--succes">Заявка отправлена успешно.</div>
+                            <div class="alert alert-error">Ошибка: проверьте обязательные поля.</div>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </section>
 
     </main>
 

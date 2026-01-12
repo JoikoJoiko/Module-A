@@ -31,6 +31,113 @@
     </header>
 
     <main>
+        <section class="section">
+            <div class="container">
+                <div class="account-top">
+                    <div>
+                        <h1>Личный кабинет</h1>
+                        <p class="text-muted">Добро пожаловать, Иван Иванов</p>
+                    </div>
+
+                    <div class="account-actions">
+                        <a class="btn btn--ghost" href="index.html">На главную</a>
+                        <button class="btn" type="button">Выйти</button>
+                    </div>
+                </div>
+
+                <div class="account-grid">
+
+                    <section class="card">
+                        <h2 class="h3">Профиль</h2>
+
+                        <div class="profile">
+                            <div class="profile__avatar">[фото]</div>
+
+                            <div class="profile__info">
+                                <div class="profile__row">
+                                    <span class="text-muted">ФИО</span>
+                                    <b>Иванов Иван Иванович</b>
+                                </div>
+                                <div class="profile__row">
+                                    <span class="text-muted">Email</span>
+                                    <b>user@email.ru</b>
+                                </div>
+                                <div class="profile__row">
+                                    <span class="text-muted">Телефон</span>
+                                    <b>+7 (900) 123-45-67</b>
+                                </div>
+                                <div class="profile__row">
+                                    <span class="text-muted">Город</span>
+                                    <b>Чебоксары</b>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+                        
+                        <h2 class="h3">Настройки</h2>
+                        <form class="form" action="#" method="post" novalidate>
+                            <label class="field">
+                                <span>Новый пароль</span>
+                                <input class="input" type="password" placeholder="******">
+                            </label>
+
+                             <label class="field">
+                                <span>Повторите пароль</span>
+                                <input class="input" type="password" placeholder="******">
+                            </label>
+
+                            <button class="btn" type="button">Сохранить</button>
+                        </form>
+                    </section>
+
+                    <section class="card">
+                        <div class="account-section-head">
+                            <h2 class="h3">Мои заявки</h2>
+                            <a class="link" href="schedule.html">Посмотреть расписание</a>
+                        </div>
+
+                        <div class="grid applications">
+                            <article class="app">
+                                <div class="app__main">
+                                    <div class="app__title">Космический рисунок</div>
+                                    <div class="text-muted">10:00-10:30. Павильон А</div>
+                                </div>
+                                <div class="app__status badge badge--ok">Подтверждено</div>
+                                <div class="app__actions">
+                                    <button class="btn btn--ghost" type="button">Отменить</button>
+                                    <a class="btn" href="competitions.html">Детали</a>
+                                </div>
+                            </article>
+
+                            <article class="app">
+                                <div class="app__main">
+                                    <div class="app__title">Семейная ракета</div>
+                                    <div class="text-muted">12:00-12:30. Павильон Б</div>
+                                </div>
+                                <div class="app__status badge badge--warn">Ожидает</div>
+                                <div class="app__actions">
+                                    <button class="btn btn--ghost" type="button">Отменить</button>
+                                    <a class="btn" href="competitions.html">Детали</a>
+                                </div>
+                            </article>
+
+                            <article class="app app--disabled" aria-disabled="true">
+                                <div class="app__main">
+                                    <div class="app__title">Галактическая викторина</div>
+                                    <div class="text-muted">14:00-14:30. Павильон А</div>
+                                </div>
+                                <div class="app__status badge badge--bad">Отменено</div>
+                                <div class="app__actions">
+                                    <button class="btn btn--ghost" type="button">Отменить</button>
+                                    <a class="btn" href="competitions.html">Детали</a>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
 
     </main>
 

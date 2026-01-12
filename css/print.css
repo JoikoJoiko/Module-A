@@ -1,0 +1,57 @@
+@page {
+    margin: 12mm;
+}
+* {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+body {
+    background: #fff !important;
+    color: #000 !important;
+}
+.site-header, .site-footer, .nav, .menu-toggle, .theme-toggle, button, .btn, .link {
+    display: none !important;
+}
+.section {
+    padding: 0 !important;
+}
+.container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.card {
+    border: 1px solid #000 !important;
+    background: #fff !important;
+}
+.card__media {
+    border: 1px solid #000 !important;
+    background: #fff !important;
+}
+.competition-grid {
+    display: flex !important;
+}
+.competition-side {
+    margin-top: 10mmm;
+}
+.qr__box {
+    border: 1px solid #000 !important;
+    background: #fff !important;
+}
+.feedback-grid {
+    display: block !important;
+}
+.feedback-grid .card {
+    margin-top: 6mm;
+}
+h1 {
+    font-size: 18pt;
+    margin: 0 0 6mm;
+}
+h2 {
+    font-size: 13pt;
+    margin: 5mm 0 3mm;
+}
+p, li, div {
+    font-size: 11pt;
+}
